@@ -1,0 +1,17 @@
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Drug/Protein Data APIs
+PyTDC>=1.0.0
+pubchempy>=1.0.4
+requests>=2.31.0
+
+# Progress Bars & Utilities
+tqdm>=4.65.0
+
+# XML Parsing (included in Python standard library, but listed for clarity)
+# xml.etree.ElementTree - built-in
+
+# Concurrency (built-in)
+# concurrent.futures - built-in
